@@ -10,9 +10,17 @@
 
 Pull requests into `preprod` or `main` from anyone else are closed automatically. Nobody pushes to any
 branch of this repository directly. A pull request merges only when CI passes (Branch policy, Go,
-Python, End to end) and the code owner has approved it. Reviews are requested from the code owner
-automatically. After a `hotfix/*` merges into `main`, bring it back with pull requests from `main` into
-`preprod` and `develop`.
+Python, End to end, Coverage, Dependency review and CodeQL) and the code owner has approved it. Reviews
+are requested from the code owner automatically. After a `hotfix/*` merges into `main`, bring it back with
+pull requests from `main` into `preprod` and `develop`.
+
+## Test coverage
+
+The lines a pull request adds must be at least 80% covered by tests. That counts `internal/`, as run by
+the unit, integration and end-to-end tests, and the simulator; `cmd/*/main.go` is only wiring and isn't
+counted. The Coverage check's summary lists each changed file: ☀️ 90% or more, 👍 80–89%, 👎 below 80%.
+To check unit-test coverage before pushing, run the commands at the top of
+[scripts/new_code_coverage.py](scripts/new_code_coverage.py).
 
 ## Making a change
 
