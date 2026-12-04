@@ -39,7 +39,7 @@ caused them, so a replay after a crash changes nothing ([ADR-0004](docs/adr/0004
 
 ## Results
 
-Measured on 2026-11-29 and 2026-11-30 on the development machine (4 CPUs, 7.9 GB of RAM, Docker Desktop
+Measured on a test machine (4 CPUs, 7.9 GB of RAM, Docker Desktop
 with 3.76 GiB, and the usual desktop apps running). Details, procedures and every run:
 [docs/results.md](docs/results.md).
 
