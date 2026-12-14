@@ -9,6 +9,10 @@ updates:
     # dependencies are bumped here, through develop.
     allow:
       - dependency-type: all
+    # All modules in one weekly pull request: separate ones change neighbouring go.mod lines and conflict.
+    groups:
+      go-modules:
+        patterns: ["*"]
   - package-ecosystem: github-actions
     directory: /
     target-branch: develop
